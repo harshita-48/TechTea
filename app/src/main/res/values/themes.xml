@@ -1,0 +1,4 @@
+<resources>
+    <style name="Theme.TechTea" parent="@android:style/Theme.DeviceDefault.NoActionBar" />
+    <color name="ic_background">#0F2A2E</color>
+</resources>
