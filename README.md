@@ -1,4 +1,9 @@
 # TechTea
+## Why I built this
+
+A few weeks ago I attended a tech summit, and someone I know asked me what was happening in AI. I went blank. I wanted a simple way to stay updated, so I built TechTea: a personal Android app with one tab for AI news and one for general tech.
+
+I know apps like this already exist. I built it anyway, because building it taught me far more than downloading one would have: Kotlin, Jetpack Compose, Gradle, sideloading, and Git.
 
 A tiny personal Android news reader: one tab for AI news, one for general tech. Public RSS feeds only: no API keys, no backend, no AI summaries.
 
